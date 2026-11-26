@@ -13,6 +13,9 @@
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:razzki.g123@gmail.com)
 
 ---
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Hardware](https://img.shields.io/badge/Hardware-Acer%20Aspire%207-green)
+---
 
 <img align="right" src="https://github.com/hannsraaz/hannsraaz/blob/536786ed24fc3cb42830c89ebdd1a954ae0d07af/cat-crazy-cat.gif" width="200"/>
 
