@@ -13,6 +13,10 @@
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:razzki.g123@gmail.com)
 
 ---
+https://camo.githubusercontent.com/9e5a71bdba13a72c7b3a103907539106c2a709551605bb6e24765b9484d7afbb/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f48617264776172652d41636572253230417370697265253230372d677265656e
+http://camo.githubusercontent.com/e220f1eb78420e89f97e2669ec1afb774af762f1bb06e039daf8de4233617cfd/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f506c6174666f726d2d57696e646f77732d626c7565
+
+---
 
 <img align="right" src="https://github.com/hannsraaz/hannsraaz/blob/536786ed24fc3cb42830c89ebdd1a954ae0d07af/cat-crazy-cat.gif" width="200"/>
 
